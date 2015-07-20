@@ -31,3 +31,5 @@
 习题的解答通过Markdown和LaTex的方式提供。
 
 [Markdown编码规范](Markdown编码规范)
+
+[LaTeX编码规范](LaTeX编码规范)
