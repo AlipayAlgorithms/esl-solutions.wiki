@@ -21,15 +21,15 @@ Markdown语法中只有一种撰写方式的，直接参考语法说明。但Mar
 1. Headers使用不带后缀的Atx-style，而不使用underline-ish style。
 
   ```md
-  <!--- Correct -->
+  <!-- Correct -->
   # H1
   ## H2
 
-  <!--- Wrong -->
+  <!-- Wrong -->
   # H1 #
   ## H2 ##
 
-  <!--- Wrong -->
+  <!-- Wrong -->
   Alt-H1
   ======
   Alt-H2
@@ -38,33 +38,33 @@ Markdown语法中只有一种撰写方式的，直接参考语法说明。但Mar
 1. Horizontal rule使用3个连续的hyphen即`---`。
 
   ```md
-  <!--- Correct -->
+  <!-- Correct -->
   ---
 
-  <!--- Wrong -->
+  <!-- Wrong -->
   ***
   ___
   ```
 1. Strong emphasis (bold)使用`**`，Emphasis (italics)使用`_`。
 
   ```md
-  <!--- Correct -->
+  <!-- Correct -->
   **Strong emphasis, aka bold**
   _Emphasis, aka italics_
   Combined emphasis with **asterisks and _underscores_**.
   ~~Scratch this.~~
 
-  <!--- Wrong -->
+  <!-- Wrong -->
   __Strong emphasis, aka bold__
   *Emphasis, aka italics*
   ```
 1. 文本不要自己断行，而是依赖于编辑器（GitHub Wiki及IPython Notebook）的line wrap功能。
 
   ```md
-  <!--- Correct -->
+  <!-- Correct -->
   GitHub uses "GitHub Flavored Markdown," or GFM, across the site--in issues, comments, and pull requests. It differs from standard Markdown (SM) in a few significant ways, and adds some additional functionality.
 
-  <!--- Wrong -->
+  <!-- Wrong -->
   GitHub uses "GitHub Flavored Markdown," or GFM, across the site--in issues,
   comments, and pull requests. It differs from standard Markdown (SM) in a few
   significant ways, and adds some additional functionality.
@@ -72,11 +72,11 @@ Markdown语法中只有一种撰写方式的，直接参考语法说明。但Mar
 1. Ordered lists使用数字`1`，而不要自行使用别的数字（`2`到`9`）。
 
   ```md
-  <!--- Correct -->
+  <!-- Correct -->
   1. item a
   1. item b
 
-  <!--- Wrong -->
+  <!-- Wrong -->
   1. item a
   2. item b
   ```
@@ -84,24 +84,24 @@ Markdown语法中只有一种撰写方式的，直接参考语法说明。但Mar
 1. Unordered lists使用`-`，而不使用`*`和`+`。
 
   ```md
-  <!--- Correct -->
+  <!-- Correct -->
   - item a
   - item b
 
-  <!--- Wrong -->
+  <!-- Wrong -->
   * item a
   + item b
   ```
 1. Table不要手工对齐单元格，那样会给维护带来不必要的困难。注意，Table不是Markdown原生的，但GitHub Wiki及IPython Notebook都支持。
 
   ```md
-  <!--- Correct -->
+  <!-- Correct -->
   Markdown | Less | Pretty
   --- | --- | ---
   *Still* | `renders` | **nicely**
   1 | 2 | 3
 
-  <!--- Wrong -->
+  <!-- Wrong -->
   Markdown | Less      | Pretty
   -------- | --------- | ----------
   *Still*  | `renders` | **nicely**
