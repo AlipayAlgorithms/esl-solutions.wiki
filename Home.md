@@ -8,6 +8,12 @@
 
 [习题解答内容](solution-content)
 
+## Commit message规范
+
+不同类型的读书笔记，以及习题解答都需要在commit message上有所区分。
+
+[Commit message规范](commit-message-guide)
+
 ## 编码规范
 
 习题的解答通过Markdown和LaTex的方式提供。
