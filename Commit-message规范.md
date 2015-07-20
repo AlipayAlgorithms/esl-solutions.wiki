@@ -38,9 +38,8 @@ Details:
 
 ## 读书笔记commit message规范
 
-为了方便安排顺序和方便检索，读书笔记的commit message的summary为包含如下元素的ID：
+为了方便排序和检索，读书笔记commit message的summary为包含如下元素的ID：
 
-1. 章；
 1. 页；
 1. 行、图号、表号、公式号；
 1. 关键描述。
@@ -48,7 +47,7 @@ Details:
 下面的示例是指对第2章、从第30页倒数第3行到第31页第3行的正文的笔记：
 
 ```
-note [ch:2] [(p:30:-3)-(p:31:3)] bias-understanding.
+note [(p:30:-3)-(p:31:3)] bias-understanding.
 
 Details:
 
@@ -58,19 +57,19 @@ Details:
 对图的笔记的summary可以如下：
 
 ```
-note [ch:4] [p:112] [fig:4.7] blue-dots.
+note [p:112] [fig:4.7] blue-dots.
 ```
 
 对表的笔记的summary可以如下：
 
 ```
-note [ch:3] [p:50] [tab:3.2] z-score.
+note [p:50] [tab:3.2] z-score.
 ```
 
 对公式的笔记的summary可以如下：
 
 ```
-note [ch:4] [p:119] [eq:4.18] [p:120] [eq:4.19] likelihood.
+note [p:119] [eq:4.18] [p:120] [eq:4.19] likelihood.
 ```
 
 ## 读书笔记修改commit message规范
@@ -78,7 +77,7 @@ note [ch:4] [p:119] [eq:4.18] [p:120] [eq:4.19] likelihood.
 对已有读书笔记进行修改的commit message需要包含原笔记的ID和enhancement字样，格式如下：
 
 ```
-note enhancement [ch:2] [(p:30:-3)-(p:31:3)] bias-understanding.
+note enhancement [(p:30:-3)-(p:31:3)] bias-understanding.
 
 Details:
 
