@@ -12,10 +12,10 @@
 
 不同类型的读书笔记，以及习题解答都需要在commit message上有所区分。
 
-[Commit message规范](commit-message-guide)
+[Commit message规范](Commit message规范)
 
 ## 编码规范
 
 习题的解答通过Markdown和LaTex的方式提供。
 
-[Markdown编码规范](markdown-style)
+[Markdown编码规范](Markdown编码规范)
